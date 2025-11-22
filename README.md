@@ -2,7 +2,7 @@
 # 🎟️ Raffle Application (Serverless on AWS)
 
 
-## 📂 Project Structure
+### 📂 Project Structure
 
 ```
 raffle-app/
